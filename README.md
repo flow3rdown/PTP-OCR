@@ -1,4 +1,4 @@
 # PTP
 
-The code is currently being processed and reviewed, and will be made publicly available soon. Stay tuned! 😊
+[2026.12] We have released the new OCR model, VenusOCR2.0, and upgraded PTPv2. Please check it out at [VenusOCR](https://github.com/flow3rdown/VenusOCR)
 
